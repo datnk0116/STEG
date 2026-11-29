@@ -1,0 +1,67 @@
+[Exiftool](https://www.aperisolve.com/wiki/tools/exiftool)
+Success
+Bit Depth
+8
+Color Type
+RGB
+Compression
+Deflate/Inflate
+Directory
+..
+ExifTool Version Number
+13.25
+File Access Date/Time
+2026:11:27 15:18:11+00:00
+File Inode Change Date/Time
+2026:11:27 15:18:04+00:00
+File Modification Date/Time
+2026:11:27 15:18:04+00:00
+File Name
+50e20c3c11b894e904d215d23b22ee11.png
+File Permissions
+-rw-r--r--
+File Size
+9.4 kB
+File Type
+PNG
+File Type Extension
+png
+Filter
+Adaptive
+Image Height
+512
+Image Size
+512x512
+Image Width
+512
+Interlace
+Noninterlaced
+MIME Type
+image/png
+Megapixels
+0.262
+[Binwalk](https://www.aperisolve.com/wiki/tools/binwalk)
+Success
+Scan Time: 2026-11-27 15:18:16 Target File: /app/aperisolve/results/50e20c3c11b894e904d215d23b22ee11/50e20c3c11b894e904d215d23b22ee11.png MD5 Checksum: 50e20c3c11b894e904d215d23b22ee11 Signatures: 436 DECIMAL HEXADECIMAL DESCRIPTION -------------------------------------------------------------------------------- 41 0x29 Zlib compressed data, default compression Scan Time: 2026-11-27 15:18:16 Target File: /app/aperisolve/results/50e20c3c11b894e904d215d23b22ee11/46fcd25b4d5181523fa04f28f0822133/_50e20c3c11b894e904d215d23b22ee11.png.extracted/29 MD5 Checksum: 9d0e4effd77d951cea1c265e06586c40 Signatures: 436 DECIMAL HEXADECIMAL DESCRIPTION --------------------------------------------------------------------------------
+[Foremost](https://www.aperisolve.com/wiki/tools/foremost)
+Success
+Processing: ../50e20c3c11b894e904d215d23b22ee11.png|*|
+[Pngcheck](https://www.aperisolve.com/wiki/tools/pngcheck)
+Success
+File: ../50e20c3c11b894e904d215d23b22ee11.png (9406 bytes) chunk IHDR at offset 0x0000c, length 13 512 x 512 image, 24-bit RGB, non-interlaced chunk IDAT at offset 0x00025, length 9349 zlib: deflated, 32K window, default compression chunk IEND at offset 0x024b6, length 0 No errors detected in ../50e20c3c11b894e904d215d23b22ee11.png (3 chunks, 98.8% compression).
+[Pcrt](https://www.aperisolve.com/wiki/tools/pcrt)
+Success
+Correct PNG header Correct IHDR CRC at offset 0x1D IHDR chunk check complete at offset 0x8 IDAT chunk check complete at offset 0x21 Correct IEND chunk IEND chunk check complete
+PNG was repaired and saved
+[Identify](https://www.aperisolve.com/wiki/tools/identify)
+Success
+Image: ../50e20c3c11b894e904d215d23b22ee11.png Format: PNG (Portable Network Graphics) Geometry: 512x512 Class: DirectClass Type: true color Depth: 8 bits-per-pixel component Channel Depths: Red: 8 bits Green: 8 bits Blue: 8 bits Channel Statistics: Red: Minimum: 16448.00 (0.2510) Maximum: 17476.00 (0.2667) Mean: 16449.70 (0.2510) Standard Deviation: 24.02 (0.0004) Green: Minimum: 19789.00 (0.3020) Maximum: 20817.00 (0.3176) Mean: 19790.68 (0.3020) Standard Deviation: 24.22 (0.0004) Blue: Minimum: 52685.00 (0.8039) Maximum: 53713.00 (0.8196) Mean: 52686.68 (0.8039) Standard Deviation: 24.22 (0.0004) Filesize: 9.2Ki Interlace: No Orientation: Unknown Background Color: white Border Color: #DFDFDF Matte Color: #BDBDBD Page geometry: 512x512+0+0 Compose: Over Dispose: Undefined Iterations: 0 Compression: Zip Png:IHDR.color-type-orig: 2 Png:IHDR.bit-depth-orig: 8 Signature: 2e450af3940d0363be4dc4feaad8fe91eeefa5428a39a115405439f3db079f85 Tainted: False User Time: 0.010u Elapsed Time: 0m:0.013890s Pixels Per Second: 18.0Mi
+[Openstego](https://www.aperisolve.com/wiki/tools/openstego)
+No result
+OpenStego needs a password to work.
+[Zsteg](https://www.aperisolve.com/wiki/tools/zsteg)
+Success
+chunk:0:IHDR .. file: Lotus unknown worksheet or configuration, revision 0 b1,r,lsb,xy .. b1,r,msb,xy .. b1,g,lsb,xy .. b1,g,msb,xy .. b1,b,lsb,xy .. b1,b,msb,xy .. b1,rgb,lsb,xy .. b1,rgb,msb,xy .. b1,bgr,lsb,xy .. b1,bgr,msb,xy .. b2,r,lsb,xy .. b2,r,msb,xy .. file: Hitachi SH (big-endian) COFF object file, not stripped, 512 sections, 1st section name "", 2nd section name "" b2,g,lsb,xy .. text: "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUiUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU" b2,g,msb,xy .. b2,b,lsb,xy .. text: ["U" repeated 127 times] b2,b,msb,xy .. file: OpenPGP Public Key b2,rgb,lsb,xy .. b2,rgb,msb,xy .. b2,bgr,lsb,xy .. b2,bgr,msb,xy .. file: OpenPGP Secret Key b3,r,lsb,xy .. file: PowerPC OpenFirmware FORTH Dictionary, Text length: 0 bytes, Data length: 0 bytes, BSS length: 0 bytes, Symbol Table length: 0 bytes, Entry Point: 00000000, Text Relocation Table length: 0 bytes, Data Relocation Table length: 0 bytes b3,r,msb,xy .. b3,g,lsb,xy .. b3,g,msb,xy .. b3,b,lsb,xy .. b3,b,msb,xy .. b3,rgb,lsb,xy .. b3,rgb,msb,xy .. b3,bgr,lsb,xy .. b3,bgr,msb,xy .. b4,r,lsb,xy .. b4,r,msb,xy .. b4,g,lsb,xy .. b4,g,msb,xy .. b4,b,lsb,xy .. b4,b,msb,xy .. b4,rgb,lsb,xy .. b4,rgb,msb,xy .. b4,bgr,lsb,xy .. b4,bgr,msb,xy ..
+[Strings](https://www.aperisolve.com/wiki/tools/strings)
+Success
+IHDR IDATx nQ$T %,cs jnN$G pZMR JtWs tYNg H-Vb9T -e"< `s/} `s/] ZI`{u* d=!p $5G7- uE9% e='p YsG` {|E?a \KDuD IMqwl To1I h\tg H-}$ ('AB JAm^" {\gA- <$4o =blz %)z4 AU@H]c ~KRS FXs, ncS Fy|!IY )N8! ,YMq :Bsmh~ `{ j)(f [M= XJ[f ,u5Y <{J6 lai- =U'N] p2u& T,+U ^>oL !j'`i1 Bs7w ;QZj ~SoT FpF; -r2jC /7>E9h f/ak^ ]s# R $*E\ [3'D E<jEtIjQW_^ @,VoVg MQ73 R]e8 p*QSkQ N,Ea nVdE E yL G)iI 51JA kZ4V~ *D$w g,[Q 1wWo P5b[ pzm, duKRu 8.GQ pL-5 IEND

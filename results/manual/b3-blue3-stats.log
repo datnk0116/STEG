@@ -1,0 +1,7 @@
+size: 512x512
+mode: RGB
+total_pixels: 262144
+unique_colors: 49
+background_color: (64, 77, 205) (258916/262144 = 98.77%)
+non_background_pixels: 3228
+non_background_band: |x - y| <= 9

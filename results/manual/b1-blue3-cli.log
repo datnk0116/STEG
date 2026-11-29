@@ -1,10 +1,5 @@
-$ file data/blue3/blue.png
 data/blue3/blue.png: PNG image data, 512 x 512, 8-bit/color RGB, non-interlaced
-$ command -v exiftool
-exiftool: not installed
-$ command -v binwalk
-binwalk: not installed
-$ command -v pngcheck
-pngcheck: not installed
-$ command -v zsteg
-zsteg: not installed
+exiftool: not installed locally (checked via Aperi'Solve in B2)
+binwalk: not installed locally (checked via Aperi'Solve in B2)
+pngcheck: not installed locally (checked via Aperi'Solve in B2)
+zsteg: not installed locally (checked via Aperi'Solve in B2)

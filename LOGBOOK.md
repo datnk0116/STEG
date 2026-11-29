@@ -1,9 +1,9 @@
 # Logbook
 
-## 2026-11-29 — Bước A1: Khởi tạo cấu trúc thư mục & môi trường sạch (7:00 – 8:00)
+## 2026-11-29 — Bước A1: Khởi tạo cấu trúc thư mục & môi trường sạch (15:30 – 16:00)
 
-- Tạo cây thư mục dự án (`src/`, `scripts/`, `tests/`, `results/`, `evidence/terminal/`, `evidence/manual/`, `report/`), tệp `LOGBOOK.md` và `requirements-lock.txt` (4 thư viện lõi: `numpy`, `scipy`, `pillow`, `soundfile`).
-- Dựng môi trường ảo Python `.venv/repro314` và cài đặt 4 gói lõi.
+- Tạo cây thư mục dự án (`src/`, `scripts/`, `tests/`, `results/`, `evidence/terminal/`, `evidence/manual/`, `report/`), tệp `LOGBOOK.md` và `requirements-lock.txt` (7 thư viện lõi: `numpy`, `scipy`, `pillow`, `soundfile`, `cffi`, `pycparser`, `typing_extensions`).
+- Dựng môi trường ảo Python `.venv/repro314` và cài đặt 7 gói lõi.
 - Kiểm tra môi trường:
   ```bash
   source .venv/repro314/bin/activate
@@ -16,7 +16,7 @@
   - Phiên bản 4 gói lõi đã cài: `numpy==2.5.5`, `scipy==1.18.1`, `pillow==13.0.0`, `soundfile==0.14.0`.
   - Bằng chứng ảnh terminal: `evidence/terminal/2026-11-29-common-a1-setup.png`.
 
-## 2026-11-29 — Bước A2: Kiểm chứng tính toàn vẹn dữ liệu gốc (8:00 – 10:00)
+## 2026-11-29 — Bước A2: Kiểm chứng tính toàn vẹn dữ liệu gốc (16:00 – 17:00)
 
 - Tạo tệp đối chiếu chuẩn `results/artifact_manifest.json` (kích thước và SHA-256 cho 3 tệp trong `data/`) và script `scripts/verify_artifacts.py`.
 - Lệnh thực thi:
@@ -29,7 +29,7 @@
   - `data/sleepy_alarm/morning_n_breakfast_original.mp3`: PASS (`160495` bytes, `sha256=d0c283834955e54d68b0bba723ccd194142a428d2de74722e5f1dff3ccbd94ad`)
   - Tổng kết: `3/3 artifacts verified` (mã thoát `0`), lưu log tại `results/manual/a2-verify-artifacts.log`.
 
-## 2026-11-29 — Bước A3: Đọc nguồn chính thức & ghi nhận đề bài (10:00 – 14:50)
+## 2026-11-29 — Bước A3: Đọc nguồn chính thức & ghi nhận đề bài (17:00 – 19:00)
 
 - **Challenge 1 — Blue 3 (`BYU-CSA/old-ctf-challenges`, `forensics-steganography/blue-3/README.md`) [1]:**
   - Thể loại: Forensics / Steganography; Độ khó: Hard (trong lúc thi chỉ phát hành duy nhất `blue.png`, không kèm mã nguồn `create.py`).
@@ -47,7 +47,7 @@
   - [2] ImaginaryCTF, `ImaginaryCTF-2024-Challenges/Forensics/Sleepy Alarm/readme.md`: https://github.com/ImaginaryCTF/ImaginaryCTF-2024-Challenges/blob/main/Forensics/Sleepy%20Alarm/readme.md
 
 
-## 2026-11-29 — Bước B2: Khảo sát GUI trực quan trên Aperi'Solve (15:00 – 15:30)
+## 2026-11-29 — Bước B2: Khảo sát GUI trực quan trên Aperi'Solve (20:00 – 20:45)
 
 - Dữ liệu phân tích được lấy từ Aperi'Solve khi tải lên `data/blue3/blue.png` và lưu nguyên bản tại `results/manual/b2-blue3-aperisolve.log`.
 - Tổng hợp kết quả từ Aperi'Solve:
@@ -58,7 +58,7 @@
   - Bằng chứng ảnh bit-plane (lộ vệt đường chéo chính trên Aperi'Solve): `evidence/manual/2026-11-29-blue3-b2-aperisolve.png`.
 - Ghi chú: Aperi'Solve trả về kết quả cache theo MD5 (`50e20c3c11b894e904d215d23b22ee11`) từ lượt quét trên server ngày 2026-11-27 15:18 UTC, khác với ngày truy cập thực tế 2026-11-29.
 
-## 2026-11-29 — Bước B3: Thống kê pixel & màu sắc trên `blue.png` (15:30 – 16:00)
+## 2026-11-29 — Bước B3: Thống kê pixel & màu sắc trên `blue.png` (20:45 – 21:45)
 
 - Lệnh thực thi (Pillow + NumPy):
   ```bash

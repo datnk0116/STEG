@@ -1,0 +1,247 @@
+{
+  "step": "E6",
+  "evaluated_at": "2026-12-03 14:08:40",
+  "threshold_locked_at": "2026-12-02 16:42:00",
+  "locked_thresholds": {
+    "image_dom_min": 0.9,
+    "image_std_min": 0.01,
+    "image_std_max": 3.0,
+    "audio_local_peak_to_bg_p90_min": 50.0,
+    "audio_old_global_ratio_min": 0.01
+  },
+  "independent_test_metrics": {
+    "image_detector": {
+      "n_pos": 10,
+      "n_neg": 12,
+      "tp": 10,
+      "fp": 0,
+      "tn": 12,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "audio_local_20ms_detector": {
+      "n_pos": 10,
+      "n_neg": 12,
+      "tp": 10,
+      "fp": 1,
+      "tn": 11,
+      "fn": 0,
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1": 0.9524
+    },
+    "audio_old_global_detector": {
+      "n_pos": 10,
+      "n_neg": 12,
+      "tp": 0,
+      "fp": 1,
+      "tn": 11,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "audio_test_details": [
+    {
+      "clip": "Beacon.m4r",
+      "label": "neg",
+      "global_band_ratio": 4e-06,
+      "local_peak_to_bg_p90": 2.987,
+      "windows_analyzed": 174,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Bell Tower.m4r",
+      "label": "neg",
+      "global_band_ratio": 4.1e-05,
+      "local_peak_to_bg_p90": 3.8,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Blues.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.0,
+      "local_peak_to_bg_p90": 2.282,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Boing.m4r",
+      "label": "neg",
+      "global_band_ratio": 7e-06,
+      "local_peak_to_bg_p90": 2.878,
+      "windows_analyzed": 191,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Breaking-EncoreInfinitum.m4r",
+      "label": "neg",
+      "global_band_ratio": 2e-06,
+      "local_peak_to_bg_p90": 6.433,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Bulletin.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.0,
+      "local_peak_to_bg_p90": 3.455,
+      "windows_analyzed": 261,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "By The Seaside.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.0001,
+      "local_peak_to_bg_p90": 4.124,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Canopy-EncoreInfinitum.m4r",
+      "label": "neg",
+      "global_band_ratio": 3e-06,
+      "local_peak_to_bg_p90": 2.882,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Chalet-EncoreInfinitum.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.0,
+      "local_peak_to_bg_p90": 1.487,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Chimes.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.06047,
+      "local_peak_to_bg_p90": 234.096,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": true
+    },
+    {
+      "clip": "Chirp-EncoreInfinitum.m4r",
+      "label": "neg",
+      "global_band_ratio": 0.000253,
+      "local_peak_to_bg_p90": 11.774,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Circuit.m4r",
+      "label": "neg",
+      "global_band_ratio": 1.9e-05,
+      "local_peak_to_bg_p90": 2.516,
+      "windows_analyzed": 350,
+      "pred_local": false,
+      "pred_old": false
+    },
+    {
+      "clip": "Constellation.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.001427,
+      "local_peak_to_bg_p90": 1952.579,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Cosmic.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.000882,
+      "local_peak_to_bg_p90": 75453830.954,
+      "windows_analyzed": 341,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Crickets.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.001058,
+      "local_peak_to_bg_p90": 1000000.0,
+      "windows_analyzed": 341,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Crystals.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.002961,
+      "local_peak_to_bg_p90": 4838157.71,
+      "windows_analyzed": 341,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Daybreak-EncoreInfinitum.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.000125,
+      "local_peak_to_bg_p90": 1025.589,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Departure-EncoreInfinitum.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.00047,
+      "local_peak_to_bg_p90": 4353.602,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Digital.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.000846,
+      "local_peak_to_bg_p90": 1082812.341,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Dollop-EncoreInfinitum.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.000909,
+      "local_peak_to_bg_p90": 7127.927,
+      "windows_analyzed": 350,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Doorbell.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.005356,
+      "local_peak_to_bg_p90": 8789821.848,
+      "windows_analyzed": 341,
+      "pred_local": true,
+      "pred_old": false
+    },
+    {
+      "clip": "Duck.m4r",
+      "label": "pos",
+      "global_band_ratio": 0.003158,
+      "local_peak_to_bg_p90": 87045587.338,
+      "windows_analyzed": 341,
+      "pred_local": true,
+      "pred_old": false
+    }
+  ]
+}

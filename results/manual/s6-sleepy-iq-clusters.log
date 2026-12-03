@@ -1,0 +1,18 @@
+=== Case 1: No prefix (aligned-only from lag=1729) ===
+symbols: 348
+centers: [0.00018, 0.00202, 0.00491]
+counts: [38, 152, 158]
+ranges: [(4e-05, 0.00036), (0.00167, 0.00235), (0.00435, 0.00522)]
+separators: 38
+invalid_groups: 1
+length: 38
+decoded: ctf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}
+=== Case 2: With prefix (keeping 0..1728) ===
+symbols: 350
+centers: [0.0001, 0.002, 0.00497]
+counts: [38, 153, 159]
+ranges: [(1e-05, 0.00029), (0.00174, 0.00228), (0.00446, 0.00525)]
+separators: 38
+invalid_groups: 0
+length: 39
+decoded: ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}

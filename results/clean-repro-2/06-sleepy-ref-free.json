@@ -1,0 +1,21 @@
+{
+  "challenge": "sleepy-alarm",
+  "mode": "reference_free",
+  "input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference": null,
+  "sample_rate": 44100,
+  "lag_samples": null,
+  "correlation": null,
+  "symbols": 350,
+  "separators": 40,
+  "invalid_groups": 10,
+  "centroids": [
+    0.000369,
+    0.002095,
+    0.004843
+  ],
+  "flag": null,
+  "decoded_text": "ictfbsn33_NaYukiaarm_2234dc1b2}",
+  "length": 0,
+  "format_valid": false
+}

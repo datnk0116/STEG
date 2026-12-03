@@ -1,0 +1,267 @@
+{
+  "challenge": "sleepy-alarm",
+  "step": "E3",
+  "stego_input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference_input": "data/sleepy_alarm/morning_n_breakfast_original.mp3",
+  "summary": {
+    "baseline_pass": 1,
+    "variants_pass": 5,
+    "variants_total": 22,
+    "total_trials": 23
+  },
+  "baseline": {
+    "side": "none",
+    "transform": "baseline",
+    "format_valid": true,
+    "matched_chars": 39,
+    "expected_length": 39,
+    "invalid_groups": 0,
+    "separators": 38,
+    "lag_samples": 1729,
+    "correlation": 0.999873
+  },
+  "variants": [
+    {
+      "side": "stego",
+      "transform": "gain_0.25",
+      "format_valid": false,
+      "matched_chars": 0,
+      "expected_length": 39,
+      "invalid_groups": 176,
+      "separators": 176,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "stego",
+      "transform": "gain_0.5",
+      "format_valid": false,
+      "matched_chars": 3,
+      "expected_length": 39,
+      "invalid_groups": 22,
+      "separators": 46,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "stego",
+      "transform": "gain_0.75",
+      "format_valid": true,
+      "matched_chars": 39,
+      "expected_length": 39,
+      "invalid_groups": 0,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "stego",
+      "transform": "gain_1.25",
+      "format_valid": false,
+      "matched_chars": 12,
+      "expected_length": 39,
+      "invalid_groups": 1,
+      "separators": 37,
+      "lag_samples": 1729,
+      "correlation": 0.999786
+    },
+    {
+      "side": "stego",
+      "transform": "gain_1.5",
+      "format_valid": false,
+      "matched_chars": 6,
+      "expected_length": 39,
+      "invalid_groups": 4,
+      "separators": 37,
+      "lag_samples": 1729,
+      "correlation": 0.998877
+    },
+    {
+      "side": "stego",
+      "transform": "gain_1.75",
+      "format_valid": false,
+      "matched_chars": 5,
+      "expected_length": 39,
+      "invalid_groups": 5,
+      "separators": 36,
+      "lag_samples": 1729,
+      "correlation": 0.996531
+    },
+    {
+      "side": "stego",
+      "transform": "noise_30dB",
+      "format_valid": true,
+      "matched_chars": 39,
+      "expected_length": 39,
+      "invalid_groups": 0,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.999627
+    },
+    {
+      "side": "stego",
+      "transform": "noise_20dB",
+      "format_valid": false,
+      "matched_chars": 0,
+      "expected_length": 39,
+      "invalid_groups": 113,
+      "separators": 113,
+      "lag_samples": 1729,
+      "correlation": 0.997398
+    },
+    {
+      "side": "stego",
+      "transform": "noise_10dB",
+      "format_valid": false,
+      "matched_chars": 0,
+      "expected_length": 39,
+      "invalid_groups": 143,
+      "separators": 143,
+      "lag_samples": 1729,
+      "correlation": 0.975916
+    },
+    {
+      "side": "stego",
+      "transform": "bandpass_7.5_8.5k",
+      "format_valid": false,
+      "matched_chars": 4,
+      "expected_length": 39,
+      "invalid_groups": 12,
+      "separators": 41,
+      "lag_samples": 1729,
+      "correlation": 0.011352
+    },
+    {
+      "side": "stego",
+      "transform": "resample_22050",
+      "format_valid": true,
+      "matched_chars": 39,
+      "expected_length": 39,
+      "invalid_groups": 0,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.999843
+    },
+    {
+      "side": "reference",
+      "transform": "gain_0.25",
+      "format_valid": false,
+      "matched_chars": 3,
+      "expected_length": 39,
+      "invalid_groups": 19,
+      "separators": 46,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "reference",
+      "transform": "gain_0.5",
+      "format_valid": false,
+      "matched_chars": 4,
+      "expected_length": 39,
+      "invalid_groups": 6,
+      "separators": 41,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "reference",
+      "transform": "gain_0.75",
+      "format_valid": true,
+      "matched_chars": 39,
+      "expected_length": 39,
+      "invalid_groups": 0,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.999873
+    },
+    {
+      "side": "reference",
+      "transform": "gain_1.25",
+      "format_valid": false,
+      "matched_chars": 7,
+      "expected_length": 39,
+      "invalid_groups": 2,
+      "separators": 37,
+      "lag_samples": 1729,
+      "correlation": 0.999787
+    },
+    {
+      "side": "reference",
+      "transform": "gain_1.5",
+      "format_valid": false,
+      "matched_chars": 6,
+      "expected_length": 39,
+      "invalid_groups": 6,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.998883
+    },
+    {
+      "side": "reference",
+      "transform": "gain_1.75",
+      "format_valid": false,
+      "matched_chars": 5,
+      "expected_length": 39,
+      "invalid_groups": 11,
+      "separators": 36,
+      "lag_samples": 1729,
+      "correlation": 0.996542
+    },
+    {
+      "side": "reference",
+      "transform": "noise_30dB",
+      "format_valid": false,
+      "matched_chars": 9,
+      "expected_length": 39,
+      "invalid_groups": 2,
+      "separators": 39,
+      "lag_samples": 1729,
+      "correlation": 0.999624
+    },
+    {
+      "side": "reference",
+      "transform": "noise_20dB",
+      "format_valid": false,
+      "matched_chars": 0,
+      "expected_length": 39,
+      "invalid_groups": 92,
+      "separators": 97,
+      "lag_samples": 1729,
+      "correlation": 0.997379
+    },
+    {
+      "side": "reference",
+      "transform": "noise_10dB",
+      "format_valid": false,
+      "matched_chars": 0,
+      "expected_length": 39,
+      "invalid_groups": 136,
+      "separators": 135,
+      "lag_samples": 1729,
+      "correlation": 0.975748
+    },
+    {
+      "side": "reference",
+      "transform": "bandpass_7.5_8.5k",
+      "format_valid": false,
+      "matched_chars": 4,
+      "expected_length": 39,
+      "invalid_groups": 8,
+      "separators": 36,
+      "lag_samples": 1729,
+      "correlation": 0.013428
+    },
+    {
+      "side": "reference",
+      "transform": "resample_22050",
+      "format_valid": true,
+      "matched_chars": 39,
+      "expected_length": 39,
+      "invalid_groups": 0,
+      "separators": 38,
+      "lag_samples": 1729,
+      "correlation": 0.999843
+    }
+  ]
+}

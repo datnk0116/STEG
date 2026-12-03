@@ -1,0 +1,92 @@
+{
+  "challenge": "blue3",
+  "step": "E3",
+  "input": "data/blue3/blue.png",
+  "summary": {
+    "baseline_pass": 1,
+    "variants_pass": 1,
+    "variants_total": 9
+  },
+  "baseline": {
+    "name": "baseline",
+    "format_valid": true,
+    "matched_positions": 50,
+    "expected_length": 50,
+    "grid_n": 50,
+    "flag": "byuctf{more_blue_steganography_da_ba_dee_nkiY9CyP}"
+  },
+  "variants": [
+    {
+      "name": "brightness_0.9",
+      "format_valid": false,
+      "matched_positions": 47,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "brightness_1.1",
+      "format_valid": false,
+      "matched_positions": 28,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "contrast_0.9",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "contrast_1.1",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "blur_0.3",
+      "format_valid": true,
+      "matched_positions": 50,
+      "expected_length": 50,
+      "grid_n": 50,
+      "flag": "byuctf{more_blue_steganography_da_ba_dee_nkiY9CyP}"
+    },
+    {
+      "name": "crop_16px",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "noise_sigma_0.5",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "noise_sigma_1.0",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    },
+    {
+      "name": "noise_sigma_2.0",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag": null
+    }
+  ]
+}

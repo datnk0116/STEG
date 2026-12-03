@@ -1,0 +1,21 @@
+{
+  "challenge": "sleepy-alarm",
+  "mode": "reference",
+  "input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference": "data/sleepy_alarm/morning_n_breakfast_original.mp3",
+  "sample_rate": 44100,
+  "lag_samples": 1729,
+  "correlation": 0.999873,
+  "symbols": 350,
+  "separators": 38,
+  "invalid_groups": 0,
+  "centroids": [
+    0.000103,
+    0.001997,
+    0.004973
+  ],
+  "flag": "ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}",
+  "decoded_text": "ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}",
+  "length": 39,
+  "format_valid": true
+}

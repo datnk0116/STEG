@@ -1,0 +1,18 @@
+{
+  "challenge": "blue3",
+  "input": "data/blue3/blue.png",
+  "image_size": [
+    512,
+    512
+  ],
+  "background_rgb": [
+    64,
+    77,
+    205
+  ],
+  "grid_n": 50,
+  "block_size": 10,
+  "flag": "byuctf{more_blue_steganography_da_ba_dee_nkiY9CyP}",
+  "length": 50,
+  "format_valid": true
+}

@@ -1,0 +1,12 @@
+sample_rate: 44100
+stego_frames: 441840, original_frames: 438912
+lag_samples: 1729 (39.206 ms)
+overlap_samples: 438912
+corr_left: 0.999803
+corr_right: 0.999897
+corr_mono: 0.999873
+rms_stego_left: 0.155332
+rms_residual_left: 0.003085
+rms_reduction_pct: 98.01%
+residual_7s_peak_hz: 8000.00
+residual_7s_band_7900_8100_pct: 52.40%

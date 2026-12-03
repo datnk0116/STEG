@@ -1,0 +1,7 @@
+prefix_samples: 0..1728 (39.206 ms)
+stego_left_prefix_rms: 0.002672
+stego_right_prefix_rms: 0.000001
+sym 0 [0:882]: iq_residual=0.001982, iq_stego=0.001982
+sym 1 [882:1764]: iq_residual=0.005007, iq_stego=0.005007
+sym 2 [1764:2646]: iq_residual=0.004980, iq_stego=0.004983
+sym 3 [2646:3528]: iq_residual=0.001987, iq_stego=0.002022

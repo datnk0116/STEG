@@ -1,0 +1,5 @@
+grid_n: 50, block_size: 10x10
+background_rgb: (64, 77, 205)
+non_bg_pixels_in_block0: 58/100
+channel_delta_sum (R, G, B): (30, 37, 31)
+manual_sum: 30 + 37 + 31 = 98 -> 'b'

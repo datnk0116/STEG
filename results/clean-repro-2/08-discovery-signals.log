@@ -1,0 +1,48 @@
+self-check PASS
+{
+  "challenge": "sleepy-alarm",
+  "stego_input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference_input": "data/sleepy_alarm/morning_n_breakfast_original.mp3",
+  "channel": "left",
+  "alignment_lag_samples": 1729,
+  "stego_7s_periodogram": {
+    "sample_rate": 44100,
+    "samples": 308700,
+    "duration_sec": 7.0,
+    "dominant_peak_hz": 1598.71,
+    "band_hz": [
+      7900.0,
+      8100.0
+    ],
+    "band_peak_hz": 8000.0,
+    "band_power_ratio": 0.000257,
+    "band_power_percent": 0.0257
+  },
+  "residual_aligned_7s_periodogram": {
+    "sample_rate": 44100,
+    "samples": 308700,
+    "duration_sec": 7.0,
+    "dominant_peak_hz": 8000.0,
+    "band_hz": [
+      7900.0,
+      8100.0
+    ],
+    "band_peak_hz": 8000.0,
+    "band_power_ratio": 0.524007,
+    "band_power_percent": 52.4007
+  },
+  "residual_full_7s_periodogram": {
+    "sample_rate": 44100,
+    "samples": 308700,
+    "duration_sec": 7.0,
+    "dominant_peak_hz": 8000.0,
+    "band_hz": [
+      7900.0,
+      8100.0
+    ],
+    "band_peak_hz": 8000.0,
+    "band_power_ratio": 0.531176,
+    "band_power_percent": 53.1176
+  },
+  "figure_svg": "report/figures/sleepy_s5_psd_before_after.svg"
+}

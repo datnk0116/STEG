@@ -1,0 +1,14 @@
+test_decode_sleepy_alarm_prefix_regression_1_5_symbols (test_audio.TestSleepyAlarmDecoder.test_decode_sleepy_alarm_prefix_regression_1_5_symbols) ... ok
+test_decode_sleepy_alarm_with_reference (test_audio.TestSleepyAlarmDecoder.test_decode_sleepy_alarm_with_reference) ... ok
+test_decode_sleepy_alarm_without_reference_fails (test_audio.TestSleepyAlarmDecoder.test_decode_sleepy_alarm_without_reference_fails) ... ok
+test_blue3_cli_exact_match (test_exact_match.TestExactMatchCLI.test_blue3_cli_exact_match) ... ok
+test_sleepy_alarm_cli_with_reference_exact_match (test_exact_match.TestExactMatchCLI.test_sleepy_alarm_cli_with_reference_exact_match) ... ok
+test_sleepy_alarm_cli_without_reference_exits_2 (test_exact_match.TestExactMatchCLI.test_sleepy_alarm_cli_without_reference_exits_2) ... ok
+test_decode_blue3_blank_image_fails (test_image.TestBlue3Decoder.test_decode_blue3_blank_image_fails) ... ok
+test_decode_blue3_real_artifact (test_image.TestBlue3Decoder.test_decode_blue3_real_artifact) ... ok
+test_decode_blue3_synthetic_image (test_image.TestBlue3Decoder.test_decode_blue3_synthetic_image) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.800s
+
+OK

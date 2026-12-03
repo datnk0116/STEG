@@ -1,0 +1,36 @@
+self-check PASS
+{
+  "image_detector": {
+    "n_pos": 10,
+    "n_neg": 12,
+    "tp": 10,
+    "fp": 0,
+    "tn": 12,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "audio_local_20ms_detector": {
+    "n_pos": 10,
+    "n_neg": 12,
+    "tp": 10,
+    "fp": 1,
+    "tn": 11,
+    "fn": 0,
+    "precision": 0.9091,
+    "recall": 1.0,
+    "f1": 0.9524
+  },
+  "audio_old_global_detector": {
+    "n_pos": 10,
+    "n_neg": 12,
+    "tp": 0,
+    "fp": 1,
+    "tn": 11,
+    "fn": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  }
+}

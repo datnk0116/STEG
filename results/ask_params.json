@@ -1,0 +1,21 @@
+{
+  "challenge": "sleepy-alarm",
+  "stego_input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference_input": "data/sleepy_alarm/morning_n_breakfast_original.mp3",
+  "alignment_lag_samples": 1729,
+  "sample_rate": 44100,
+  "carrier_peak_hz": 7999.98,
+  "band_hz": [
+    7899.98,
+    8099.98
+  ],
+  "band_power_ratio": 0.474143,
+  "band_power_percent": 47.41,
+  "transition_count": 220,
+  "single_symbol_intervals": 128,
+  "symbol_samples": 887.44,
+  "symbol_period_ms": 20.12,
+  "estimated_baud": 49.69,
+  "carrier_end_sample": 308784,
+  "carrier_end_sec": 7.0019
+}

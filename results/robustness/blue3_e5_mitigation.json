@@ -1,0 +1,59 @@
+{
+  "challenge": "blue3",
+  "step": "E5",
+  "input": "data/blue3/blue.png",
+  "summary": {
+    "mitigations_tested": 5,
+    "mitigations_blocking_flag": 4
+  },
+  "baseline": {
+    "mitigation": "baseline",
+    "format_valid": true,
+    "matched_positions": 50,
+    "expected_length": 50,
+    "grid_n": 50,
+    "flag_readable": true
+  },
+  "mitigations": [
+    {
+      "mitigation": "blur_0.5",
+      "format_valid": true,
+      "matched_positions": 50,
+      "expected_length": 50,
+      "grid_n": 50,
+      "flag_readable": true
+    },
+    {
+      "mitigation": "blur_1.0",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag_readable": false
+    },
+    {
+      "mitigation": "jpeg_q95_png",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag_readable": false
+    },
+    {
+      "mitigation": "jpeg_q75_png",
+      "format_valid": false,
+      "matched_positions": 0,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag_readable": false
+    },
+    {
+      "mitigation": "resize_99pct_back",
+      "format_valid": false,
+      "matched_positions": 20,
+      "expected_length": 50,
+      "grid_n": null,
+      "flag_readable": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+self-check PASS
+{
+  "challenge": "sleepy-alarm",
+  "step": "E1",
+  "input": "data/sleepy_alarm/morning_n_breakfast.mp3",
+  "reference_baseline": {
+    "flag": "ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}",
+    "length": 39,
+    "invalid_groups": 0,
+    "separators": 38,
+    "format_valid": true
+  },
+  "variants": [
+    {
+      "variant": "lr_only",
+      "symbols": 350,
+      "separators": 38,
+      "invalid_groups": 0,
+      "centroids": [
+        4.4e-05,
+        0.001992,
+        0.004992
+      ],
+      "matched_chars": 39,
+      "expected_length": 39,
+      "format_valid": true,
+      "exit_code": 0,
+      "decoded_text": "ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}"
+    },
+    {
+      "variant": "bandpass_7500_8500",
+      "symbols": 350,
+      "separators": 42,
+      "invalid_groups": 14,
+      "centroids": [
+        0.000391,
+        0.002074,
+        0.004911
+      ],
+      "matched_chars": 5,
+      "expected_length": 39,
+      "format_valid": false,
+      "exit_code": 2,
+      "decoded_text": "ictsn33_NaYukiaarm_2234dc1b2}"
+    },
+    {
+      "variant": "lr_plus_bandpass_7500_8500",
+      "symbols": 350,
+      "separators": 38,
+      "invalid_groups": 0,
+      "centroids": [
+        5.2e-05,
+        0.002001,
+        0.004978
+      ],
+      "matched_chars": 39,
+      "expected_length": 39,
+      "format_valid": true,
+      "exit_code": 0,
+      "decoded_text": "ictf{1_sl33py_NaYuKi_alarm_2a634dc1bb2}"
+    }
+  ]
+}
+self-check PASS
+E2 Gain LS Summary: raw_pass=2/12, ls_pass=6/12
+side      gain  clip_L | RAW(ok/inv)     | LS(alpha, ok/inv)
+stego     x0.25      0 | False  0/39 i=176 | a=0.2500 True  39/39 i=0
+stego     x0.5       0 | False  3/39 i=22  | a=0.5000 True  39/39 i=0
+stego     x0.75      0 | True  39/39 i=0   | a=0.7500 True  39/39 i=0
+stego     x1.25    443 | False 12/39 i=1   | a=1.2475 False 12/39 i=1
+stego     x1.5    1958 | False  6/39 i=4   | a=1.4816 False  7/39 i=6
+stego     x1.75   4690 | False  5/39 i=5   | a=1.6932 False  5/39 i=5
+reference x0.25      0 | False  3/39 i=19  | a=3.9999 True  39/39 i=0
+reference x0.5       0 | False  4/39 i=6   | a=1.9999 True  39/39 i=0
+reference x0.75      0 | True  39/39 i=0   | a=1.3333 True  39/39 i=0
+reference x1.25    438 | False  7/39 i=2   | a=0.8014 False  7/39 i=2
+reference x1.5    1942 | False  6/39 i=6   | a=0.6736 False  4/39 i=4
+reference x1.75   4694 | False  5/39 i=11  | a=0.5866 False  5/39 i=6
+Prefix 0..1728: stego_R_8k=0.000000, orig_L_8k=0.000004, sym0_L=0.001982, sym1_L=0.005007

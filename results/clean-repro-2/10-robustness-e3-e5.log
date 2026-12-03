@@ -1,0 +1,52 @@
+self-check PASS
+Blue 3: baseline=1/1, variants=1/9
+  baseline         | valid=True  | 50/50
+  brightness_0.9   | valid=False | 47/50
+  brightness_1.1   | valid=False | 28/50
+  contrast_0.9     | valid=False |  0/50
+  contrast_1.1     | valid=False |  0/50
+  blur_0.3         | valid=True  | 50/50
+  crop_16px        | valid=False |  0/50
+  noise_sigma_0.5  | valid=False |  0/50
+  noise_sigma_1.0  | valid=False |  0/50
+  noise_sigma_2.0  | valid=False |  0/50
+Sleepy Alarm: baseline=1/1, variants=5/22 (total=23 trials)
+  baseline                   | valid=True  | 39/39 | inv=  0 | corr=0.9999
+  stego     gain_0.25         | valid=False |  0/39 | inv=176 | corr=0.9999
+  stego     gain_0.5          | valid=False |  3/39 | inv= 22 | corr=0.9999
+  stego     gain_0.75         | valid=True  | 39/39 | inv=  0 | corr=0.9999
+  stego     gain_1.25         | valid=False | 12/39 | inv=  1 | corr=0.9998
+  stego     gain_1.5          | valid=False |  6/39 | inv=  4 | corr=0.9989
+  stego     gain_1.75         | valid=False |  5/39 | inv=  5 | corr=0.9965
+  stego     noise_30dB        | valid=True  | 39/39 | inv=  0 | corr=0.9996
+  stego     noise_20dB        | valid=False |  0/39 | inv=113 | corr=0.9974
+  stego     noise_10dB        | valid=False |  0/39 | inv=143 | corr=0.9759
+  stego     bandpass_7.5_8.5k | valid=False |  4/39 | inv= 12 | corr=0.0114
+  stego     resample_22050    | valid=True  | 39/39 | inv=  0 | corr=0.9998
+  reference gain_0.25         | valid=False |  3/39 | inv= 19 | corr=0.9999
+  reference gain_0.5          | valid=False |  4/39 | inv=  6 | corr=0.9999
+  reference gain_0.75         | valid=True  | 39/39 | inv=  0 | corr=0.9999
+  reference gain_1.25         | valid=False |  7/39 | inv=  2 | corr=0.9998
+  reference gain_1.5          | valid=False |  6/39 | inv=  6 | corr=0.9989
+  reference gain_1.75         | valid=False |  5/39 | inv= 11 | corr=0.9965
+  reference noise_30dB        | valid=False |  9/39 | inv=  2 | corr=0.9996
+  reference noise_20dB        | valid=False |  0/39 | inv= 92 | corr=0.9974
+  reference noise_10dB        | valid=False |  0/39 | inv=136 | corr=0.9757
+  reference bandpass_7.5_8.5k | valid=False |  4/39 | inv=  8 | corr=0.0134
+  reference resample_22050    | valid=True  | 39/39 | inv=  0 | corr=0.9998
+self-check PASS
+Mitigation         | BER(312b) | SER(350s) | match | inv | 8k_amp   | readable
+baseline           |    0.00%  |    0.00%  | 39/39 |   0 | 0.003143 | True
+bandstop_7.5_8.5k  |   87.18%  |   81.14%  |  0/39 | 245 | 0.000327 | False
+lowpass_7.5k       |    5.45%  |    6.86%  |  3/39 |  19 | 0.001150 | False
+mp3_128k           |    0.00%  |    0.00%  | 39/39 |   0 | 0.002963 | True
+mp3_96k            |    1.28%  |    1.43%  | 14/39 |   5 | 0.002948 | False
+mp3_64k            |    5.13%  |    4.57%  |  4/39 |  20 | 0.002896 | False
+self-check PASS
+Mitigation         | valid | matched | readable
+baseline           | True  | 50/50   | True
+blur_0.5           | True  | 50/50   | True
+blur_1.0           | False |  0/50   | False
+jpeg_q95_png       | False |  0/50   | False
+jpeg_q75_png       | False |  0/50   | False
+resize_99pct_back  | False | 20/50   | False

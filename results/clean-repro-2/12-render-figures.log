@@ -1,0 +1,36 @@
+self-check PASS
+{
+  "total_symbols": 350,
+  "clusters": [
+    {
+      "label": "separator",
+      "count": 38,
+      "centroid": 0.000103,
+      "min": 5e-06,
+      "max": 0.000292
+    },
+    {
+      "label": "bit_0",
+      "count": 153,
+      "centroid": 0.001997,
+      "min": 0.001744,
+      "max": 0.002277
+    },
+    {
+      "label": "bit_1",
+      "count": 159,
+      "centroid": 0.004973,
+      "min": 0.004456,
+      "max": 0.005246
+    }
+  ],
+  "thresholds": [
+    0.00105,
+    0.003485
+  ],
+  "gaps": [
+    0.001452,
+    0.002179
+  ],
+  "figure_svg": "report/figures/sleepy_s7_ask_histogram.svg"
+}

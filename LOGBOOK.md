@@ -151,9 +151,9 @@
   - Nguồn: `BYU-CSA/old-ctf-challenges` (`forensics-steganography/blue-3/README.md`, tham chiếu `create.py` và `solve.py`, tác giả Micheal Erickson).
   - Flag chính thức trong tài liệu gốc: `byuctf{more_blue_steganography_da_ba_dee_nkiY9CyP}` (50 ký tự) — khớp 50/50 ký tự với kết quả decoder ở Bước B5.
   - Cơ chế chính thức: từ ảnh nền xanh đồng nhất, chia lưới các khối vuông dọc đường chéo chính ứng với từng ký tự của flag, cộng `+1` vào một kênh màu ngẫu nhiên của pixel trong khối lặp lại đúng bằng mã ASCII ký tự; giải mã bằng cách thử độ dài `n`, cộng tổng độ lệch màu trong mỗi khối và lọc theo định dạng `byuctf{[0-9a-zA-Z_]*}`. Chế độ Hard khi thi chỉ phát hành duy nhất `blue.png`.
-- **So sánh định lượng Cách A (Thủ công B1–B4) vs Cách B (Script tự động B5):**
+- **So sánh định lượng Cách A (Thủ công B2–B4) vs Cách B (Script tự động B5):**
 
-| Tiêu chí | Cách A — Thủ công (B1–B4) | Cách B — Script tự động (B5) |
+| Tiêu chí | Cách A — Thủ công (B2–B4) | Cách B — Script tự động (B5) |
 | --- | --- | --- |
 | Thời gian thực hiện | ~3 giờ khảo sát & tính tay (`Aperi'Solve`, thống kê pixel, tính tay khối 0–1) | `< 0.4 s` mỗi lần chạy sau khi hoàn thiện script (`0.331 s` cho 4 unit test) |
 | Độ lặp lại | Thấp (dễ sai sót nếu tính thủ công đủ 50 khối) | 100% (tự động hóa hoàn toàn, có bộ test hồi quy) |
@@ -520,7 +520,7 @@
 
 - **Nội dung đã hoàn thiện trong `report/REPORT.md`:**
   - Dựng đủ khung 12 mục chuẩn báo cáo (`UET.CN3124`, MSSV `24021404`, hạn nộp `13/12/2026`), để trống có đánh dấu cho Mục 1–4, Mục 9–10 và Phụ lục sẽ điền ở Report phần 2.
-  - **Mục 5 (Quy trình thực hiện):** mô tả trình tự thủ công trước — script sau qua các giai đoạn A, B (B1–B6) và S (S1–S8, Clean Repro 1), chỉ dẫn chiếu số liệu về Mục 6.
+  - **Mục 5 (Quy trình thực hiện):** mô tả trình tự thủ công trước — script sau qua các giai đoạn A, B (B2–B6) và S (S1–S8, Clean Repro 1), chỉ dẫn chiếu số liệu về Mục 6.
   - **Mục 6 (Kết quả thực nghiệm — nguồn số liệu duy nhất):** tổng hợp đầy đủ số liệu thật của Blue 3, Sleepy Alarm, Clean Repro 1 và trọn bộ 6 thí nghiệm mở rộng E1–E6 (mỗi số liệu chỉ định nghĩa 1 lần duy nhất tại đây), kèm nhúng 2 biểu đồ SVG thật `figures/sleepy_s5_psd_before_after.svg` và `figures/sleepy_s7_ask_histogram.svg`.
   - **Mục 7 (Phân tích kỹ thuật & Phòng thủ):** trả lời đủ 7 câu hỏi bắt buộc cho cả Blue 3 và Sleepy Alarm (gồm giải thích vùng prefix 2 symbol, dung lượng ước tính và biện pháp giảm thiểu đã kiểm chứng ở E3–E6).
   - **Mục 8 (Phần mở rộng & So sánh nguồn ngoài):** tổng hợp ý nghĩa khoa học của E1–E6 và lập bảng so sánh chuẩn hóa với README Blue 3 `[1]`, record Sleepy Alarm `[2]` và writeup Cook1e `[10]`.
@@ -550,4 +550,4 @@
   - `scripts/run_steganalysis_benchmark.py --eval-test --local-thr=50.0 --locked-at="2026-12-02 16:42:00"` (`11-steganalysis-e6.log`): `self-check PASS`; kiểm tra JSON trong `13-diff-summary.log` xác nhận toàn bộ `locked_thresholds`, `independent_test_metrics` (`image F1=1.0`, `audio_local_20ms F1=0.9524`, `audio_old_global F1=0.0`) và `audio_test_details` trùng khớp 100% (chỉ cập nhật `evaluated_at` sang `2026-12-03 14:08:40`).
 - **Dọn dẹp & bằng chứng:**
   - Đã xóa sạch venv tạm (`rm -rf /tmp/steg-clean-2`, `CLEANUP_OK`).
-  - Bằng chứng ảnh terminal (Ảnh #16): `evidence/terminal/2026-12-04-common-clean2-repro.png` (chờ người dùng tự chụp theo lệnh hiển thị tóm tắt `results/clean-repro-2/`).
+  - Bằng chứng ảnh terminal (Ảnh #19): `evidence/terminal/2026-12-03-common-clean2-repro.png` (đã chụp lúc `14:14` ngày `03/12` và chuẩn hóa tên tệp).
